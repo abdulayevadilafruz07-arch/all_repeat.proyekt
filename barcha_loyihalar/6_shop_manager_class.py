@@ -70,3 +70,58 @@ def shop_manager(shop:Shop):
         else:
             break
 # shop_manager(shop1)
+
+
+
+
+
+
+
+
+#
+#
+#
+# class Product:
+#     def __init__(self, title, prize, date,tugash_muddati, email, phone):
+#         self.title = title
+#         self.prize = prize
+#         self.date = date
+#         self.tugash_muddati = tugash_muddati
+#         self.email = email
+#         self.phone = phone
+#
+# product1=Product('wqef','wef','555467','thjhn','rthg','ekj')
+# baza=[product1]
+#
+#
+# def view_product(s:list):
+#     for item in s:
+#         print(f'title: {item.title}, prize: {item.prize}, date: {item.date}, tugash_muddati: {item.tugash_muddati}, email: {item.email}, phone: {item.phone} ')
+#
+#
+#
+# def add_product(s:list):
+#     title = input('title: ')
+#     prize = input('prize: ')
+#     date = input('date: ')
+#     tugash_muddati = input('tugash_muddati: ')
+#     email = input('email: ')
+#     phone = input('phone: ')
+#     productw=Product(title, prize, date, tugash_muddati, email, phone)
+#     s.append(productw)
+# # view_product(baza)
+# # add_product(baza)
+#
+#
+#
+# def manager(s:list):
+#     while True:
+#         kod=input('1. view product\n2. add product\n3. exit\n')
+#         if kod=='1':
+#             view_product(s)
+#         elif kod=='2':
+#             add_product(s)
+#         else:
+#             break
+#
+# manager(baza)
